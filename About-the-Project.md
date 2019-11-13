@@ -6,7 +6,7 @@ Create an immersive online experience that showcases the Azure Kinect’s abilit
 
 Graphic, 3D, Dimensional, Depth, Interactive, Networked, Online, Bidirectional, Immersive, Surround, Playful 
   
-# Initial ideas / Prototype 
+# Initial Ideas / Prototype 
 
 ## Idea 1: Immersive Live Concert 
 
