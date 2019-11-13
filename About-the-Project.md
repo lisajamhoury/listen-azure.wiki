@@ -14,11 +14,17 @@ Broadcast Azure Kinect depth data of a live “concert” to a website that visu
 
 Users either have control over their own view, or contribute to a shared view, in which all audience members are seeing the combination of each of the user's changes to the visualizations. (User testing needed to see which is a more satisfying experience.)
 
-Optional: If possible to get directional audio from the Azure Kinect 7-mic array, the experience can have immersive audio, where the user moves through the 3d scene and the sound changes based on position. This could be really interesting if there are multiple instruments or voices being broadcast. For example: a guitar, a vocalist and drums that the user can navigate between.
+### Option
 
-Optional: Use two (or more) calibrated Kinects to create a wider depth view to be broadcast. 
+If possible to get directional audio from the Azure Kinect 7-mic array, the experience can have immersive audio, where the user moves through the 3d scene and the sound changes based on position. This could be really interesting if there are multiple instruments or voices being broadcast. For example: a guitar, a vocalist and drums that the user can navigate between.
 
-Tech: Use the open source tools node_kinect and Kinectron to bring the Azure Kinect into the browser and across networks. Build the experience in Three.JS in Chrome.
+### Option
+
+Use two (or more) calibrated Kinects to create a wider depth view to be broadcast. 
+
+### Tech
+
+Use the open source tools node_kinect and Kinectron to bring the Azure Kinect into the browser and across networks. Build the experience in Three.JS in Chrome.
 
 ## Idea 2: Immersive Music “Video”
 
